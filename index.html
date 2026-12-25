@@ -1,676 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="keywords" content="Ram Kolisetti, portfolio, Ram, full stack dev, personal portfolio lifecodes, portfolio design, portfolio website, personal portfolio" />
-    <meta name="description" content="Welcome to Ram Kolisetti's Portfolio. Full-Stack Web Developer and IoT Developer" />
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- xterm.js -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xterm@5.1.0/css/xterm.css" />
-    <script src="https://cdn.jsdelivr.net/npm/xterm@5.1.0/lib/xterm.js"></script>
-    <!-- Favicon -->
-    <link id='favicon' rel="shortcut icon" href="./assets/images/favicon.png" type="image/x-png">
-    <title>Portfolio | Ram Kolisetti</title>
-</head>
-<body oncontextmenu="return false">
-
-<!-- pre loader -->
-<div class="loader">
-    <div class="loader-content">
-        <svg class="circular" viewBox="25 25 50 50">
-            <circle class="path" cx="50" cy="50" r="20" fill="none" stroke-width="2" stroke-miterlimit="10"/>
-        </svg>
-    </div>
-</div>
-
-<!-- navbar starts -->
-<header>
-        <a href="/" class="logo"><span class="logo-text">RK</span> Ram Kolisetti</a>
-
-        <div id="menu" class="fas fa-bars"></div>
-        <nav class="navbar">
-            <ul>
-            <li><a class="active" href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#work">Work</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><button id="theme-toggle" class="theme-toggle">
-                <i class="fas fa-moon"></i>
-            </button></li>
-            </ul>
-        </nav>
-</header>
-<!-- navbar ends -->
-
-<!-- Add this after header -->
-<div class="scroll-progress"></div>
-
-<!-- hero section starts -->
-<section class="home" id="home">
-    <div id="particles-js"></div>
-    <div class="content">
-        <div class="text-content">
-            <div class="greeting-container">
-                <p class="greeting">👋 Hi There, I'm</p>
-                <div class="name-container">
-                    <h2 class="name">Ram <span>Kolisetti</span></h2>
-                    <div class="title-badge">Full Stack Developer & IoT Enthusiast</div>
-                </div>
-            </div>
-            <div class="text-animate">
-                <h3>I am into <span class="typing-text"></span></h3>
-            </div>
-            <p class="description">Passionate Full Stack Developer & IoT Enthusiast crafting innovative digital solutions with modern technologies and creative approaches.</p>
-            <div class="cta-buttons">
-                <a href="#about" class="btn primary-btn">
-                    <span>About Me</span>
-                    <i class="fas fa-arrow-circle-down"></i>
-                </a>
-                <a href="#work" class="btn secondary-btn">
-                    <span>View Work</span>
-                    <i class="fas fa-laptop-code"></i>
-                </a>
-            </div>
-            <div class="socials">
-                <ul class="social-icons">
-                    <li>
-                        <a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/ram-kolisetti-53a49a326/" target="_blank">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                    </li> 
-                    <li>
-                        <a class="github" aria-label="GitHub" href="https://github.com/Ram-Kolisetti" target="_blank">
-                            <i class="fab fa-github"></i>
-                        </a>
-                    </li>
-                    <li>
-                        <a class="instagram" aria-label="Instagram" href="https://www.instagram.com/ramkumar_kolisetti" target="_blank">
-                            <i class="fab fa-instagram"></i>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-        <div class="hero-image">
-            <div class="image-container">
-                <div class="image-wrapper">
-                    <img src="./assets/images/hero1.jpg" alt="Ram Kolisetti" class="tilt">
-                </div>
-                <div class="background-shape"></div>
-            </div>
-        </div>
-    </div>
-    <div class="scroll-indicator">
-        <div class="mouse">
-            <div class="wheel"></div>
-        </div>
-        <div class="arrow"></div>
-    </div>
-</section>
-<!-- hero section ends -->
-
-
-<!-- about section starts -->
-<section class="about" id="about">
-    <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
-    
-    <div class="row">
-
-    <div class="image">
-        <img draggable="false" class="tilt" src="./assets/images/profile2.jpg" alt="">
-    </div>
-    <div class="content">
-        <h3>I'm Ram</h3>
-        <span class="tag">Full Stack Developer</span>
-        
-        <p>I am a Full-Stack Developer based in Tamil Nadu, India.
-          I am a Computer Science Engineering undergraduate specializing in IoT at Sathyabhama University.
-          I am passionate about improving my coding skills and developing applications and websites.
-          I build WebApps and Websites using modern frameworks and tools.
-          Working on innovative projects to enhance my skills.
-          Love creating Full-Stack solutions and exploring IoT-based applications. </p>
-        
-        <div class="box-container">
-            <div class="box">
-              <p><span> age: </span> 20</p>
-              <p><span> phone : </span> +91 9391739243</p>
-            </div> 
-            <div class="box">
-              <p><span> email : </span> kolisettiramkumar5@gmail.com</p>
-              <p><span> place : </span> AndraPradesh, India - 533201</p>
-            </div>
-        </div>
-        
-        <div class="resumebtn">
-            <a href="https://drive.google.com/file/d/183un_ATUTUgjeZ_vQ34Mm2zIz91Sc92I/view?usp=sharing" target="_blank" class="btn"><span>Resume</span>
-                <i class="fas fa-chevron-right"></i>
-            </a>
-        </div>
-
-    </div>
-    </div>
-</section>
-<!-- about section ends -->
-
-<!-- skills section starts -->
-<section class="skills" id="skills">
-
-    <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span></h2>
-
-    <div class="container">
-          <div class="row" id="skillsContainer">
-
-            <div class="bar">
-              <div class="info">
-                <img src="https://img.icons8.com/color/48/000000/adobe-xd.png"/>
-                <span>AdobeXD</span>
-              </div>
-            </div> 
-
-      </div>
-</div>
-</section>
-<!-- skills section ends -->
-
-
-<!-- education section starts -->
-<section class="education" id="education">
-
-  <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
-
-    <p class="qoute">Education is not the learning of facts, but the training of the mind to think.</p>
-
-    <div class="box-container">
-
-    <div class="box">
-        <div class="image">
-        <img draggable="false" src="./assets/images/educat/college.jpg" alt="">
-        </div>
-        <div class="content">
-        <h3>Bachelor of Engineering in CSE-IOT</h3>
-        <p>Satyabama Institute of Science and Technology</p>
-        <h4>2023-2027 | Pursuing</h4>
-        </div>
-    </div>
-
-    <div class="box">
-      <div class="image">
-      <img draggable="false" src="./assets/images/educat/school.jpg" alt="">
-      </div>
-      <div class="content">
-      <h3>INTER(10+2) | MPC</h3>
-      <p>sri chaitanya junior college | State</p>
-      <h4>2021-2023 | Completed</h4>
-      </div>
-    </div>
-
-</div>
-</section>
-<!-- education section ends -->
-
-
-<!-- work project section starts -->
-<section class="work" id="work">
-  <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
-
-  <!-- Project Filter -->
-  <div class="project-filter">
-    <button class="filter-btn active" data-filter="all">All</button>
-    <button class="filter-btn" data-filter="web">Web Development</button>
-    <button class="filter-btn" data-filter="iot">IoT</button>
-    <button class="filter-btn" data-filter="mobile">Mobile</button>
-  </div>
-
-  <div class="box-container">
-    <div class="box tilt" data-category="web">
-      <div class="project-icon">
-        <i class="fas fa-globe"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-        <h3>Portfolio Website</h3>
-          <div class="tech-stack">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </div>
-        </div>
-        <div class="desc">
-          <p>A modern, responsive portfolio website built with HTML, CSS, and JavaScript. Features include dark mode, interactive terminal, and smooth animations.</p>
-          <div class="project-details">
-            <div class="detail-item">
-              <i class="fas fa-calendar"></i>
-              <span>2024</span>
-            </div>
-            <div class="detail-item">
-              <i class="fas fa-code-branch"></i>
-              <span>Frontend</span>
-            </div>
-          </div>
-          <div class="btns">
-            <a href="#" class="btn view-project" data-project="portfolio"><i class="fas fa-eye"></i> View</a>
-            <a href="https://github.com/Ram-Kolisetti/Portfolio-Website" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="box tilt" data-category="web">
-      <div class="project-icon">
-        <i class="fas fa-store"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>Shop Management System</h3>
-          <div class="tech-stack">
-            <span>PHP</span>
-            <span>MySQL</span>
-            <span>JavaScript</span>
-          </div>
-        </div>
-        <div class="desc">
-          <p>A comprehensive shop management system with features like inventory tracking, employee management, and sales analytics.</p>
-          <div class="project-details">
-            <div class="detail-item">
-              <i class="fas fa-calendar"></i>
-              <span>2023</span>
-            </div>
-            <div class="detail-item">
-              <i class="fas fa-code-branch"></i>
-              <span>Full Stack</span>
-            </div>
-          </div>
-          <div class="btns">
-            <a href="#" class="btn view-project" data-project="shop"><i class="fas fa-eye"></i> View</a>
-            <a href="#" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="box tilt" data-category="web">
-      <div class="project-icon">
-        <i class="fas fa-hospital"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>Hospital Management System</h3>
-          <div class="tech-stack">
-            <span>React</span>
-            <span>Node.js</span>
-            <span>MongoDB</span>
-          </div>
-        </div>
-        <div class="desc">
-          <p>A full-stack hospital management system featuring patient records, appointment scheduling, and billing management.</p>
-          <div class="project-details">
-            <div class="detail-item">
-              <i class="fas fa-calendar"></i>
-              <span>2023</span>
-            </div>
-            <div class="detail-item">
-              <i class="fas fa-code-branch"></i>
-              <span>Full Stack</span>
-            </div>
-          </div>
-          <div class="btns">
-            <a href="#" class="btn view-project" data-project="hospital"><i class="fas fa-eye"></i> View</a>
-            <a href="#" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="box tilt" data-category="iot">
-      <div class="project-icon">
-        <i class="fas fa-microchip"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>IoT Soil Monitoring System</h3>
-          <div class="tech-stack">
-            <span>ESP-12E</span>
-            <span>Arduino</span>
-            <span>Python</span>
-          </div>
-        </div>
-        <div class="desc">
-          <p>An IoT-based soil monitoring system using ESP-12E and sensors for pH analysis and moisture detection.</p>
-          <div class="project-details">
-            <div class="detail-item">
-              <i class="fas fa-calendar"></i>
-              <span>2023</span>
-            </div>
-            <div class="detail-item">
-              <i class="fas fa-code-branch"></i>
-              <span>IoT</span>
-            </div>
-          </div>
-          <div class="btns">
-            <a href="#" class="btn view-project" data-project="iot"><i class="fas fa-eye"></i> View</a>
-            <a href="#" class="btn" target="_blank">Code <i class="fas fa-code"></i></a>
-          </div>
-        </div>
-      </div>
-    </div>
-</div>
-
-<div class="viewall">
-  <a href="/projects" class="btn"><span>View All</span>
-    <i class="fas fa-arrow-right"></i>
-</a>
-</div>
-</section>
-
-
-<!-- Games section starts -->
-<section class="games" id="games">
-  <h2 class="heading">Mini <span>Games</span></h2>
-  <div class="box-container">
-    <div class="box tilt">
-      <div class="game-icon">
-        <i class="fas fa-brain"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>Memory Game</h3>
-          <div class="tech-stack">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </div>
-        </div>
-        <div class="desc">
-          <p>A classic memory card game with animations and score tracking.</p>
-          <div class="btns">
-            <a href="#" class="btn" onclick="startMemoryGame(); return false;"><i class="fas fa-gamepad"></i> Play</a>
-            <a href="#" class="btn" onclick="showGameInstructions('memory'); return false;"><i class="fas fa-info-circle"></i> Instructions</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="box tilt">
-      <div class="game-icon">
-        <i class="fas fa-dragon"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>Snake Game</h3>
-          <div class="tech-stack">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </div>
-        </div>
-        <div class="desc">
-          <p>The classic snake game with modern graphics and controls.</p>
-          <div class="btns">
-            <a href="#" class="btn" onclick="startSnakeGame(); return false;"><i class="fas fa-gamepad"></i> Play</a>
-            <a href="#" class="btn" onclick="showGameInstructions('snake'); return false;"><i class="fas fa-info-circle"></i> Instructions</a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="box tilt">
-      <div class="game-icon">
-        <i class="fas fa-puzzle-piece"></i>
-      </div>
-      <div class="content">
-        <div class="tag">
-          <h3>Tetris Game</h3>
-          <div class="tech-stack">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </div>
-        </div>
-        <div class="desc">
-          <p>The classic Tetris game with modern styling and controls.</p>
-          <div class="btns">
-            <a href="#" class="btn" onclick="startTetrisGame(); return false;"><i class="fas fa-gamepad"></i> Play</a>
-            <a href="#" class="btn" onclick="showGameInstructions('tetris'); return false;"><i class="fas fa-info-circle"></i> Instructions</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Game Modal -->
-<div class="game-modal" id="gameModal">
-  <div class="modal-content">
-    <span class="close-modal">&times;</span>
-    <div class="modal-body">
-      <div class="game-container" id="gameContainer">
-        <!-- Game content will be inserted here -->
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Instructions Modal -->
-<div class="instructions-modal" id="instructionsModal">
-  <div class="modal-content">
-    <span class="close-modal">&times;</span>
-    <div class="modal-body">
-      <h3 id="instructionsTitle"></h3>
-      <div id="instructionsContent"></div>
-    </div>
-  </div>
-</div>
-<!-- Games section ends -->
-
-<!-- experience section starts -->
-<section class="experience" id="experience">
-
-  <h2 class="heading"><i class="fas fa-briefcase"></i> Experience </h2>
-
-  <div class="timeline">
-
-    <div class="container left">
-      <div class="content">
-        <div class="tag">
-          <h2>Foundation in Programming</h2>
-        </div>
-        <div class="desc">
-            <h3>Gained expertise in C, Python, HTML, and CSS during early academic years.</h3>
-            <p>Built a strong understanding of algorithms and problem-solving.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container right">
-        <div class="content">
-          <div class="tag">
-            <h2>Exploration of IoT</h2>
-          </div>
-          <div class="desc">
-              <h3>Developed IoT projects focused on soil monitoring and pH analysis</h3>
-              <p>Utilized ESP-12E and sensors to create innovative solutions.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="container left">
-        <div class="content">
-          <div class="tag">
-            <h2>Web Development Journey</h2>
-          </div>
-          <div class="desc">
-              <h3>Designed user-friendly websites and WebApps using modern frameworks.</h3>
-              <p>Built Full-Stack applications to solve real-world challenges.</p>
-          </div>
-        </div>
-      </div>
-
-    <div class="container right">
-      <div class="content">
-        <div class="tag">
-          <h2>Hands-on Project Experience</h2>
-        </div>
-        <div class="desc">
-            <h3>Created a Shop Management System with login, inventory, and employee management.</h3>
-            <p>Developed a Hospital Management System for streamlined operations.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container left">
-      <div class="content">
-        <div class="tag">
-          <h2>Hackathon Participation</h2>
-        </div>
-        <div class="desc">
-            <h3>Worked on enhancing body detection for disaster response with advanced technology</h3>
-            <p>Collaborated with teams to build impactful solutions.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="container right">
-      <div class="content">
-        <div class="tag">
-          <h2>Continuous Learning and Growth</h2>
-        </div>
-        <div class="desc">
-            <h3>Passionately building Full-Stack clones and IoT prototypes.</h3>
-            <p>Continuously enhancing technical skills and exploring emerging tech trends</p>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="morebtn">
-    <a href="/#experience" class="btn">
-        <i class="fas fa-arrow-left"></i>
-        <span>Back to Home</span>
-  </a>
-  </div>
-
-</div>
-</section>
-<!-- experience section ends -->
-
-<!-- contact section starts -->
-<section class="contact" id="contact">
-  
-  <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
-
-  <div class="container">
-    <div class="content">
-      <div class="image-box">
-        <img draggable="false" src="./assets/images/contact1.png" alt="">
-      </div>
-    <form id="contact-form">
-      
-      <div class="form-group">
-        <div class="field">
-          <input type="text" name="name" placeholder="Name" required>
-          <i class='fas fa-user'></i>
-        </div>
-        <div class="field">
-          <input type="text" name="email" placeholder="Email" required>
-          <i class='fas fa-envelope'></i>
-        </div>
-        <div class="field">
-          <input type="text" name="phone" placeholder="Phone">
-          <i class='fas fa-phone-alt'></i>
-        </div>
-        <div class="message">
-        <textarea placeholder="Message" name="message" required></textarea>
-        <i class="fas fa-comment-dots"></i>
-        </div>
-        </div>
-      <div class="button-area">
-        <button type="submit">
-          Submit <i class="fa fa-paper-plane"></i></button>
-      </div>
-    </form>
-  </div>
-  </div>
-</section>
-<!-- contact section ends -->
-
-
-<!-- footer section starts -->
-<section class="footer">
-
-  <div class="box-container">
-
-      <div class="box">
-          <h3>Ram Kolisetti's Portfolio</h3>
-          <p>Thank you for visiting my personal portfolio website. Connect with me over socials. <br/> <br/> Keep Rising 🚀. Connect with me over live chat!</p>
-      </div>
-
-      <div class="box">
-          <h3>quick links</h3>
-          <a href="#home"><i class="fas fa-chevron-circle-right"></i> home</a>
-          <a href="#about"><i class="fas fa-chevron-circle-right"></i> about</a>
-          <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
-          <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
-          <a href="#work"><i class="fas fa-chevron-circle-right"></i> work</a>
-          <a href="#experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
-      </div>
-
-      <div class="box">
-          <h3>contact info</h3>
-          <p> <i class="fas fa-phone"></i>+91 9391739243</p>
-          <p> <i class="fas fa-envelope"></i>kolisettiramkumar@gmail.com</p>
-          <p> <i class="fas fa-map-marked-alt"></i>AndraPradesh, India-533201</p>
-          <div class="share">
-
-              <a href="https://www.linkedin.com/in/ram-kolisetti-53a49a326/" class="fab fa-linkedin" aria-label="LinkedIn" target="_blank"></a>
-              <a href="https://github.com/Ram-Kolisetti" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
-              <a href="mailto:kolisettiramkumar5@gmail.com" class="fas fa-envelope" aria-label="Mail" target="_blank"></a>
-          </div>
-      </div>
-  </div>
-
-  <h1 class="credit">Designed with <i class="fa fa-heart pulse"></i> by <a href="https://www.linkedin.com/in/ram-kolisetti-53a49a326/"> Ram Kolisetti</a></h1>
-
-</section>
-<!-- footer section ends -->
-
-
-<!-- scroll top btn -->
-<a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
-<!-- scroll back to top -->
-
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-<!-- jquery cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-
-<!-- typed.js cdn -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"></script>
-
-<!-- particle.js links -->
-<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-<script src="./assets/js/particles-config.js"></script>
-
-<!-- vanilla tilt.js links -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
-
-<!-- scroll reveal anim -->
-<script src="https://unpkg.com/scrollreveal"></script>
-
-<!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
-
-<!-- Custom scripts -->
-<script src="./assets/js/darkmode.js"></script>
-<script src="./assets/js/script.js"></script>
-<script src="./assets/js/games.js"></script>
-
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ram Kolisetti — From code to circuits</title>
+<meta name="description" content="Explore Ram Kolisetti's interactive portfolio: software, IoT, robotics, projects and achievements.">
+<link rel="icon" href="./assets/images/favicon.png">
+<style>
+:root{--bg:#191613;--paper:#f3e7d4;--muted:#b4a99a;--cyan:#54e5ee;--gold:#f3ae55;--line:#665749;--panel:#2a231e}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding:76px}body{margin:0;background:var(--bg);color:var(--paper);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--cyan);outline-offset:5px}::selection{background:var(--cyan);color:#182023}
+.header{height:72px;position:fixed;z-index:20;top:0;left:0;width:100%;display:flex;align-items:center;justify-content:space-between;padding:0 4vw;background:rgba(25,22,19,.84);backdrop-filter:blur(18px);border-bottom:1px solid #ffffff14}.brand{display:flex;align-items:center;gap:12px;font-weight:750;line-height:1.2}.brand-mark{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--cyan);color:var(--cyan);font:19px Georgia;transform:rotate(8deg)}.brand small{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-top:4px}.nav{display:flex;align-items:center;gap:25px;font-size:13px}.nav a{position:relative;padding:10px 0}.nav a.active:after{content:"";height:2px;background:var(--gold);position:absolute;left:0;right:0;bottom:2px}.sound{border:1px solid #efe1c647;background:transparent;border-radius:100px;padding:8px 13px;font-size:12px}.sound[aria-pressed=true]{border-color:var(--cyan);color:var(--cyan)}
+.rail{z-index:10;position:fixed;left:3vw;top:50%;transform:translateY(-50%);display:grid;gap:20px}.rail:before{content:"";width:1px;position:absolute;top:7px;bottom:8px;left:5px;background:var(--line)}.rail a{height:12px;display:flex;align-items:center;gap:10px;position:relative;color:var(--muted);font-size:10px}.rail a:before{content:"";width:11px;height:11px;border:1px solid var(--muted);border-radius:50%;background:var(--bg)}.rail a.active{color:var(--cyan)}.rail a.active:before{background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 15px var(--cyan)}.rail span{opacity:0;transition:opacity .25s}.rail:hover span,.rail a.active span{opacity:1}
+.chapter{min-height:100svh;position:relative;display:flex;align-items:center;padding:104px 7vw 60px 11vw;overflow:hidden;isolation:isolate;border-bottom:1px solid #fff1;background:radial-gradient(ellipse at 75% 45%,#3b2c21 0%,#221d18 40%,#181613 77%)}.chapter:after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:.15;background-image:repeating-linear-gradient(98deg,transparent 0px,#aa815c10 1px,transparent 3px,transparent 7px)}.grid{width:100%;display:grid;grid-template-columns:minmax(270px,.8fr) minmax(0,1.35fr);gap:clamp(20px,3vw,70px);align-items:center}.copy{position:relative;z-index:2}.eyebrow{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";height:1px;width:30px;background:var(--cyan)}
+h1,h2{font-family:Georgia,"Times New Roman",serif;text-transform:uppercase;font-weight:600;line-height:.94;letter-spacing:-.055em;margin:22px 0;max-width:11ch}h1{font-size:clamp(55px,7vw,116px)}h2{font-size:clamp(42px,5.4vw,82px)}.underline{display:block;width:104px;height:8px;border-top:3px solid var(--gold);transform:rotate(-5deg) skewX(-30deg);margin:12px 0 24px}.lead{font:italic 25px/1.27 Georgia,serif;color:#fff2df;max-width:22ch;margin:16px 0}.copy p{color:var(--muted);max-width:49ch;font-size:15px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid #f5e4ce66;padding:12px 17px;border-radius:7px;background:transparent;font-size:13px;font-weight:650;letter-spacing:.01em}.pill:hover{border-color:var(--cyan);color:var(--cyan)}.pill.primary{background:var(--cyan);border-color:var(--cyan);color:#152224}.meta{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px;font-size:11px;color:var(--muted)}.meta span:before{content:"◆";color:var(--gold);font-size:8px;margin-right:5px}.scroll-note{position:absolute;bottom:17px;left:50%;font-size:10px;letter-spacing:.15em;color:var(--muted);text-align:center}
+.scene{position:relative;min-height:clamp(320px,49vw,620px);height:100%;overflow:hidden;touch-action:pan-y;border-radius:18px;display:grid;place-items:center;outline:none}.scene canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab}.scene canvas:active{cursor:grabbing}.scene-helper{position:absolute;bottom:15px;right:17px;color:#c8b9a6;font-size:10px;letter-spacing:.13em;text-transform:uppercase;background:#1b1713a8;padding:5px 10px;border-radius:5px;pointer-events:none}.scene-caption{position:absolute;top:15px;left:15px;color:var(--cyan);font:10px/1.5 monospace;letter-spacing:.15em;pointer-events:none}.fallback{position:absolute;inset:0;display:grid;place-items:center;perspective:900px;transition:opacity .3s}.scene.ready .fallback{opacity:0;pointer-events:none}.fallback .model{width:70%;max-width:420px;position:relative;aspect-ratio:1.2;transform:rotateX(10deg) rotateY(-13deg);transform-style:preserve-3d;filter:drop-shadow(0 25px 25px #0009)}.fb-desk{position:absolute;bottom:17%;left:0;right:0;height:14%;background:linear-gradient(120deg,#9c6133,#4c2716);border:2px solid #d5a274;transform:rotateX(52deg);box-shadow:0 28px 0 #4d2918,0 35px 20px #0006}.fb-screen{position:absolute;left:16%;top:12%;width:66%;height:48%;border:9px solid #383430;border-radius:9px;background:linear-gradient(145deg,#0a191c,#174e55);display:grid;align-content:center;gap:10px;padding:17px;font:12px monospace;color:var(--cyan);box-shadow:7px 8px 0 #141414}.fb-screen:after{content:"";position:absolute;bottom:-45px;left:44%;width:20px;height:38px;background:#8a8276}.fb-phone{position:absolute;bottom:24%;left:4%;width:25%;height:43%;border:5px solid #514c46;border-radius:14px;background:#14282c;transform:rotate(-12deg);display:grid;place-items:center;color:var(--cyan);font:12px monospace}.fb-robot{position:absolute;right:0;bottom:24%;font-size:64px}.fallback-project .disk{width:90%;height:19%;border:2px solid #b38350;border-radius:50%;background:radial-gradient(ellipse,#97613b,#49261b);box-shadow:0 20px 0 #492b19,0 25px 0 #281914,0 36px 40px #0008;position:absolute;bottom:12%;transform:rotateX(42deg);transition:transform .6s}.fallback-project .model{transform:rotateY(var(--fallback-rotation,0deg));transition:transform .65s}.fallback-project .fb-screen{width:70%;top:6%;height:53%;left:15%;text-align:center;font-family:Georgia;font-size:23px}
+.project-area{grid-template-columns:minmax(260px,.73fr) minmax(0,1.5fr)}.stage-wrap{min-width:0}.stage-wrap .scene{min-height:clamp(280px,35vw,490px);height:auto}.stage-wrap .scene canvas{height:100%}.project-details{position:relative;z-index:3;border:1px solid #9d7b574e;background:linear-gradient(130deg,#35271d,#211d18);border-radius:14px;padding:19px 20px;box-shadow:0 16px 38px #0005}.project-top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:9px}.project-top h3{font-size:clamp(19px,2.6vw,28px);margin:0;line-height:1.1}.project-type{font-size:10px;text-transform:uppercase;letter-spacing:.13em;color:var(--cyan)}#projectDesc{font-size:13px;color:var(--muted);margin:5px 0 14px;max-width:75ch}.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;border-top:1px solid #766250;margin-top:12px;padding-top:13px}.stage-button{font-size:12px;line-height:1.25;text-align:left;position:relative;display:flex;align-items:center;gap:8px;border:0;background:none;padding:0 0 6px;color:var(--muted)}.stage-button:before{content:"";width:9px;height:9px;border:1px solid #a18b73;border-radius:50%;flex-shrink:0}.stage-button[aria-pressed=true]{color:var(--paper)}.stage-button[aria-pressed=true]:before{background:var(--cyan);border-color:var(--cyan);box-shadow:0 0 12px #55e5ee88}#stageText{font-size:12px;color:#e9d3b7;min-height:40px;padding:8px 12px;border-radius:5px;background:#15120f66;margin:0}.project-nav{display:flex;align-items:center;justify-content:space-between;margin-top:14px}.round{width:42px;height:42px;border:1px solid #bfa78466;background:#171410a5;border-radius:50%;display:grid;place-items:center;font-size:20px}.round:hover{border-color:var(--cyan);color:var(--cyan)}.dots{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.dots button{width:9px;height:9px;background:#716457;border:0;border-radius:100%;padding:0}.dots button[aria-current=true]{background:var(--cyan);box-shadow:0 0 8px var(--cyan)}.project-count{font:12px monospace;color:var(--muted)}.project-link{font-size:12px;color:var(--cyan)}.project-link[hidden]{display:none}.private-note{font-size:11px;color:var(--muted)}.private-note[hidden]{display:none}
+#achievements{background:radial-gradient(ellipse at 70% 40%,#51341e,#241b15 65%,#171411)}.cabinet-wrap{perspective:1200px;position:relative}.cabinet{padding:22px 22px 29px;display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:10px;background:repeating-linear-gradient(96deg,#3b2415 0,#754a29 5px,#52311a 10px,#5c361e 19px);border:4px solid #a26c3c;border-radius:8px;box-shadow:0 35px 65px #000a,inset 0 0 0 9px #21170f;transform-style:preserve-3d}.shelf{min-width:0;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:270px;padding:26px 8px 14px;background:radial-gradient(ellipse at 50% 0%,#a16b31,#4a2b17 35%,#24160e 90%);box-shadow:inset 0 10px 17px #0009,inset 0 -9px 8px #100a06;border-bottom:9px solid #83522d;border-top:4px solid #4b2711;transform-style:preserve-3d}.shelf:before{content:"";position:absolute;top:7px;left:40%;right:40%;height:6px;border-radius:50%;background:#ffda90;box-shadow:0 0 35px 8px #ffaa4d7a}.artifact{border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:185px;transition:transform .5s cubic-bezier(.2,.85,.22,1.2),filter .4s;transform-style:preserve-3d}.artifact:hover,.artifact:focus-visible,.artifact.selected{transform:translateZ(70px) translateY(-17px) rotateY(-6deg);filter:drop-shadow(0 0 14px #55e5ee80)}.artifact svg{width:min(100%,140px);height:160px;overflow:visible;filter:drop-shadow(6px 10px 7px #0008)}.artifact h3{font:700 12px/1.3 system-ui;text-align:center;color:#ffe5aa;margin:4px 0 0;padding:6px 8px;border:1px solid #bf92555c;border-radius:4px;background:#241b13}.artifact.selected h3{border-color:var(--cyan);color:var(--cyan)}.cabinet-detail{margin:18px auto 0;min-height:90px;padding:14px 18px;border:1px solid #54e5ee80;border-radius:9px;background:#221e1b;box-shadow:0 0 22px #54e5ee12}.cabinet-detail strong{color:var(--gold)}.cabinet-detail p{margin:4px 0 0;color:var(--muted);font-size:13px}.cabinet-bottom{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;color:#c8a57b;font-size:11px;background:#291c13;border:1px solid #78522f;border-radius:0 0 10px 10px;margin:0 12px}
+#about{background:radial-gradient(ellipse at 74% 45%,#3f3124,#201b17 70%)}.portrait{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;margin:25px 0}.portrait-frame{aspect-ratio:1/1.1;overflow:hidden;border:9px solid #8e603a;box-shadow:6px 8px 0 #432c1a,12px 16px 35px #0008;transform:rotate(-4deg);background:#32271f}.portrait-frame img{width:100%;height:100%;object-fit:cover;display:block}.portrait .name{font-weight:700;font-size:15px}.portrait .school{font-size:12px;color:var(--muted);line-height:1.5}.skill-board{padding:24px;background:linear-gradient(135deg,#36291d,#221a14);border:1px solid #92714d69;border-radius:12px;box-shadow:0 25px 45px #0005}.skill-tabs{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}.skill-tabs button{border:1px solid #8b725755;border-radius:5px;background:#171410;color:var(--muted);font-size:12px;padding:8px 10px}.skill-tabs button[aria-pressed=true]{border-color:var(--cyan);color:var(--cyan)}.skills-grid{min-height:210px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-content:start}.skill{border:1px solid #76624b5e;background:#1c1814;padding:12px 8px;border-radius:6px;display:grid;gap:6px;place-items:center;text-align:center;font-size:11px;transition:transform .2s,border-color .2s}.skill:hover{transform:translateY(-3px);border-color:var(--gold)}.skill b{color:var(--cyan);font:17px monospace}.skill-caption{font:11px monospace;color:var(--muted);margin-top:12px}
+#contact{min-height:70svh;text-align:center;justify-content:center;background:radial-gradient(ellipse,#3f2d1d,#191613 70%);padding-left:7vw}.contact-inner{max-width:720px}.contact-inner h2{max-width:100%;margin:23px auto}.contact-inner .eyebrow,.contact-inner .actions{justify-content:center}.contact-inner p{color:var(--muted)}.contact-inner .underline{margin:12px auto 25px}.footer{font-size:11px;color:var(--muted);padding:19px 7vw;display:flex;justify-content:space-between;border-top:1px solid #fff1}
+.reveal{opacity:1}.js-motion .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .75s cubic-bezier(.2,.8,.2,1)}.js-motion .reveal.visible{opacity:1;transform:translateY(0)}.js-motion .reveal.visible:nth-child(2){transition-delay:.09s}
+@media(max-width:1050px){.rail{left:15px}.chapter{padding-left:7vw}.rail span{display:none}.nav{gap:15px}.scene{min-height:430px}.stage-wrap .scene{min-height:360px}.cabinet{padding:17px 12px;gap:6px}.shelf{min-height:220px}.artifact svg{height:135px}}
+@media(max-width:760px){.header{height:63px;padding:0 4vw}.brand small{display:none}.brand{font-size:13px}.brand-mark{width:28px;height:28px}.nav{display:none}.rail{display:none}.chapter{padding:83px 5vw 35px;min-height:100svh}.grid,.project-area{grid-template-columns:1fr;gap:16px}.copy p{font-size:14px;max-width:100%}.copy h1{font-size:clamp(54px,13vw,88px);max-width:8ch;margin:12px 0}.copy h2{font-size:clamp(44px,10vw,65px);max-width:12ch;margin:12px 0}.lead{font-size:23px}.underline{margin:7px 0 15px}.scene{min-height:340px;height:42vh}.stage-wrap .scene{min-height:290px;height:38vh}.scroll-note{display:none}.actions{margin-top:17px}.meta{margin-top:16px}.cabinet{padding:12px 11px;gap:4px}.shelf{min-height:190px;padding:15px 3px 8px}.artifact{min-height:140px}.artifact svg{height:105px}.artifact h3{font-size:9px;padding:4px}.artifact:hover,.artifact.selected{transform:translateZ(30px) translateY(-7px)}.cabinet-bottom{font-size:9px;padding:7px}.portrait{grid-template-columns:108px 1fr}.skill-board{padding:15px}.skills-grid{grid-template-columns:repeat(3,minmax(0,1fr));min-height:170px}.skill{padding:9px 5px}.project-details{padding:14px}.footer{display:block;text-align:center}.footer span{display:block;margin:4px}.stage-button{font-size:11px}.project-nav{margin-top:9px}.scene-helper{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.js-motion .reveal{opacity:1;transform:none}}
+</style>
+</head><body>
+<header class="header"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">◇</span><span>Ram Kolisetti<small>Full-stack · IoT · Robotics</small></span></a><nav class="nav" aria-label="Main navigation"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#about">About</a><a href="#contact">Contact</a></nav><button class="sound" id="sound" aria-pressed="false">Sound off ♪</button></header>
+<nav class="rail" aria-label="Chapters"><a href="#home"><span>01 HOME</span></a><a href="#projects"><span>02 PROJECTS</span></a><a href="#achievements"><span>03 ACHIEVEMENTS</span></a><a href="#about"><span>04 ABOUT</span></a><a href="#contact"><span>05 CONTACT</span></a></nav>
+<main>
+<section class="chapter" id="home"><div class="grid"><div class="copy reveal"><div class="eyebrow">01 / The maker's studio</div><h1>Ram<br>Kolisetti.</h1><span class="underline"></span><p class="lead">I build things that move ideas forward.</p><p>I’m a full-stack developer and IoT maker, connecting software logic to hardware reality. Explore my studio, the prototypes I’ve built, and the milestones along the way.</p><div class="actions"><a class="pill primary" href="#projects">Explore projects →</a><a class="pill" href="#about">Meet the maker ↗</a></div><div class="meta"><span>Web & mobile</span><span>IoT & robotics</span><span>Prototyping</span></div></div><div class="scene reveal" id="studioScene" tabindex="0" aria-label="Interactive three-dimensional maker workstation. Drag to rotate."><div class="fallback"><div class="model"><div class="fb-desk"></div><div class="fb-screen"><span>&gt; RAM.STUDIO</span><span>from code</span><span>to circuits_</span></div><div class="fb-phone">APP</div><span class="fb-robot" aria-hidden="true">◉</span></div></div><div class="scene-caption">STUDIO / INTERACTIVE MODEL</div><div class="scene-helper">Drag to explore · Click objects</div></div></div><div class="scroll-note">SCROLL TO EXPLORE<br>⌄</div></section>
+<section class="chapter" id="projects"><div class="grid project-area"><div class="copy reveal"><div class="eyebrow">02 / The project gallery</div><h2>From idea<br>to MVP.</h2><span class="underline"></span><p>Every exhibit is a step in the journey from a problem to a prototype. Swipe the rotating display to explore the products, experiments, and systems I’ve worked on.</p><div class="meta"><span id="projectNumber">01 / 08 exhibits</span></div><div class="actions"><button class="pill" id="exploreNext">Rotate the stage ↻</button></div></div><div class="stage-wrap reveal"><div class="scene" id="projectScene" tabindex="0" aria-label="Rotating project display. Swipe horizontally or use left and right arrow keys."><div class="fallback fallback-project"><div class="disk"></div><div class="model"><div class="fb-screen" id="fallbackProjectName">PlayOnMyTV</div><div class="fb-phone">APP</div></div></div><div class="scene-caption">EXHIBIT / SWIPE TO ROTATE</div><div class="scene-helper">Swipe left or right</div></div><div class="project-details" aria-live="polite"><div class="project-top"><div><div class="project-type" id="projectType">Digital signage</div><h3 id="projectTitle">PlayOnMyTV</h3></div><a id="projectLink" class="project-link" href="https://github.com/ram-streetbell/PlayOnMyTV" target="_blank" rel="noopener">View code ↗</a><span class="private-note" id="privateNote" hidden>Selected work</span></div><p id="projectDesc"></p><div class="stages" aria-label="Project development stages"><button class="stage-button" data-stage="idea" aria-pressed="true">Idea</button><button class="stage-button" data-stage="prototype" aria-pressed="false">Prototype</button><button class="stage-button" data-stage="mvp" aria-pressed="false">MVP / status</button></div><p id="stageText"></p><div class="project-nav"><button class="round" id="prev" aria-label="Previous project">‹</button><div class="dots" id="dots" aria-label="Choose project"></div><button class="round" id="next" aria-label="Next project">›</button></div></div></div></div></section>
+<section class="chapter" id="achievements"><div class="grid"><div class="copy reveal"><div class="eyebrow">03 / The achievement cabinet</div><h2>Small wins.<br>Big lessons.</h2><span class="underline"></span><p>Hackathons, challenges and milestones have shaped how I approach new ideas. Interact with each object in the cabinet to reveal its story.</p><div class="meta"><span>Hover · Tap · Explore</span></div></div><div class="cabinet-wrap reveal"><div class="cabinet" aria-label="Achievement display cabinet"><div class="shelf"><button class="artifact" data-ach="1" aria-pressed="false"><svg viewBox="0 0 140 160" role="img" aria-label="A hanging medal"><defs><linearGradient id="gold1"><stop stop-color="#8e480a"/><stop offset=".45" stop-color="#ffe6a0"/><stop offset=".7" stop-color="#d79b38"/><stop offset="1" stop-color="#7c3e08"/></linearGradient></defs><path d="M40 12h22l17 67-12 9zM100 12H78L61 79l12 9z" fill="#288e9b" stroke="#50cfda" stroke-width="2"/><circle cx="70" cy="105" r="33" fill="url(#gold1)" stroke="#ffe7a4" stroke-width="3"/><circle cx="70" cy="105" r="24" fill="none" stroke="#8b581a" stroke-width="2"/><path d="M70 86l5 12 13 1-10 9 3 13-11-7-11 7 4-13-11-9 13-1z" fill="#815320"/></svg><h3>2026 HACKATHONS</h3></button></div><div class="shelf"><button class="artifact selected" data-ach="0" aria-pressed="true"><svg viewBox="0 0 140 160" role="img" aria-label="Golden winner trophy"><defs><linearGradient id="gold2" x2="1" y2="1"><stop stop-color="#8e4308"/><stop offset=".35" stop-color="#ffdf85"/><stop offset=".55" stop-color="#de8a27"/><stop offset=".75" stop-color="#fff2ac"/><stop offset="1" stop-color="#8f4008"/></linearGradient></defs><path d="M70 7c3 27 39 28 33 60-3 17-22 28-26 48H54c-2-29-31-35-28-58C29 34 60 29 70 7z" fill="url(#gold2)" stroke="#ffd989" stroke-width="2"/><path d="M75 28c-5 23-33 32-26 54 5 17 16 21 18 33 10-24 36-53 8-87z" fill="#41d9df" opacity=".9"/><path d="M48 112h44l10 24H38z" fill="#9a622f" stroke="#ffd78f"/><rect x="25" y="136" width="90" height="15" rx="3" fill="#422913" stroke="#bd8542"/><text x="70" y="146" text-anchor="middle" font-size="8" fill="#ffe6b7" font-family="sans-serif">2025 WINNER</text></svg><h3>2025 WINNER</h3></button></div><div class="shelf"><button class="artifact" data-ach="2" aria-pressed="false"><svg viewBox="0 0 140 160" role="img" aria-label="Hackathon participation plaque"><defs><linearGradient id="wood"><stop stop-color="#8c5628"/><stop offset=".5" stop-color="#58391e"/><stop offset="1" stop-color="#3a2314"/></linearGradient></defs><path d="M19 28L70 12l51 16v63c-4 28-22 43-51 57-29-14-47-29-51-57z" fill="url(#wood)" stroke="#bd8b48" stroke-width="4"/><path d="M31 36l39-12 39 12v53c-4 22-19 36-39 46-20-10-35-24-39-46z" fill="none" stroke="#cfa05a" stroke-width="2"/><text x="70" y="78" font-size="33" fill="#ffde8a" text-anchor="middle" font-family="Georgia">SIH</text><path d="M49 94l21 20 21-20" fill="none" stroke="#d1a756" stroke-width="3"/><rect x="22" y="146" width="96" height="8" rx="2" fill="#3a2112"/></svg><h3>SIH PARTICIPATION</h3></button></div></div><div class="cabinet-bottom"><span>COLLECTION / 03 OBJECTS</span><span>RAM KOLISETTI</span></div><div class="cabinet-detail" id="achievementDetail" aria-live="polite"><strong>2025 · Hackathon winner</strong><p>A milestone in my journey of building and competing.</p></div></div></div></section>
+<section class="chapter" id="about"><div class="grid"><div class="copy reveal"><div class="eyebrow">04 / Behind the work</div><h2>From code<br>to circuits.</h2><span class="underline"></span><p>I'm Ram, a Computer Science and Engineering undergraduate specializing in IoT at Sathyabama Institute of Science and Technology (2023–2027). I enjoy joining software, hardware and design to create useful experiences.</p><div class="portrait"><div class="portrait-frame"><img src="./assets/images/profile2.jpg" alt="Ram Kolisetti" loading="lazy"></div><div><div class="name">Kolisetti Venkata Ram Kumar</div><div class="school">B.E. CSE · Internet of Things<br>Full-stack developer · Embedded systems</div></div></div><div class="actions"><a class="pill" href="https://drive.google.com/file/d/183un_ATUTUgjeZ_vQ34Mm2zIz91Sc92I/view?usp=sharing" target="_blank" rel="noopener">Résumé ↗</a><a class="pill" href="https://github.com/Ram-kolisetti" target="_blank" rel="noopener">GitHub ↗</a></div></div><div class="skill-board reveal"><div class="eyebrow">The tool wall</div><h3 style="font:30px Georgia;margin:13px 0 20px">Tools I build with</h3><div class="skill-tabs" id="skillTabs" aria-label="Skill categories"></div><div class="skills-grid" id="skillsGrid"></div><div class="skill-caption">Select a category to explore my toolkit.</div></div></div></section>
+<section class="chapter" id="contact"><div class="contact-inner reveal"><div class="eyebrow">05 / What's next?</div><h2>Let's build<br>something.</h2><span class="underline"></span><p>From a line of code to a physical prototype, I'm always exploring what technology can make possible. Have an idea worth building? Let's talk.</p><div class="actions"><a class="pill primary" href="mailto:kolisettiramkumar@gmail.com">Get in touch ↗</a><a class="pill" href="https://www.linkedin.com/in/ram-kolisetti" target="_blank" rel="noopener">LinkedIn ↗</a><a class="pill" href="https://github.com/ram-streetbell" target="_blank" rel="noopener">Project GitHub ↗</a></div></div></section>
+</main><footer class="footer"><span>© Ram Kolisetti · Crafted from code to circuits.</span><a href="#home">Back to studio ↑</a></footer>
+<script>
+const projects=[{"title":"PlayOnMyTV","type":"Digital signage","tag":"TV · Web · Android","desc":"An offline-first platform exploring how businesses can manage content across TV displays.","idea":"Make updating a screen as easy as updating a playlist.","prototype":"Web management and Android TV architecture.","mvp":"In active development; offline playback and synchronization are the target.","link":"https://github.com/ram-streetbell/PlayOnMyTV","kind":"monitor","color":"#3ddce9"},{"title":"CrewBuzz","type":"Connected hardware","tag":"Android · IoT","desc":"A local-network paging system concept that bridges physical call buttons and a staff dashboard.","idea":"Make it easier for staff to respond to calls.","prototype":"Android terminal and connected call-button experience.","mvp":"A working prototype, with further deployment validation needed.","kind":"terminal","color":"#ffb34d"},{"title":"Autonomous Serving Robot","type":"Robotics","tag":"Robotics · Python · IoT","desc":"An indoor serving robot project, bringing software and physical movement together.","idea":"Explore autonomous indoor delivery.","prototype":"Navigation and commissioning tools.","mvp":"Commissioning build; physical validation is still required.","kind":"robot","color":"#66dfc2"},{"title":"PG One","type":"Property management","tag":"Android · Web API","desc":"One connected experience for residents, property managers and owners.","idea":"Simplify property operations and resident visibility.","prototype":"Role-focused mobile experiences.","mvp":"Early development; operational workflows are still in progress.","kind":"phone","color":"#d5a5ff"},{"title":"Attendance Platform","type":"Workplace tools","tag":"Android · Backend","desc":"A multi-device workplace attendance system with dedicated kiosk and admin experiences.","idea":"Make check-in and attendance review easier.","prototype":"Android kiosk and admin application structure.","mvp":"Development project; further recognition and production validation needed.","link":"https://github.com/ram-streetbell/Attendance-","kind":"terminal","color":"#ffae66"},{"title":"HealthLink360","type":"Healthcare","tag":"React · Tailwind","desc":"A role-based healthcare interface for patients, doctors and administrators.","idea":"Bring healthcare workflows together.","prototype":"Dedicated dashboard experiences.","mvp":"Prototype interface; not a claim of production healthcare deployment.","link":"https://github.com/Ram-kolisetti/Health_link_360","kind":"monitor","color":"#67d1d4"},{"title":"Expense Tracker","type":"Mobile app","tag":"React Native · Expo","desc":"A mobile app for tracking spending, budgets and financial habits.","idea":"See where your money goes.","prototype":"Transaction and budget interfaces.","mvp":"Mobile application prototype with local data persistence.","link":"https://github.com/Ram-kolisetti/Expense-Tracker","kind":"phone","color":"#ffc275"},{"title":"Shop Management System","type":"Business software","tag":"Python","desc":"A desktop application for billing, inventory and employee management.","idea":"Bring everyday shop tasks into one place.","prototype":"Role-based employee and admin interfaces.","mvp":"Desktop application with billing and stock workflows.","link":"https://github.com/Ram-kolisetti/Shop-Management-System","kind":"monitor","color":"#99d8ff"}];
+const achievements=[["2025 · Hackathon winner","A milestone in my journey of building and competing."],["2026 · Hackathon participation","Continuing to learn through collaborative build challenges and hands-on problem solving."],["Smart India Hackathon · Participation","An opportunity to explore practical ideas and collaborate on real-world problems."]];
+const groups={"Web":["HTML","CSS","JavaScript","TypeScript","React","Next.js","Tailwind CSS","Node.js","Express","PHP","Laravel"],"Mobile":["Android","Kotlin","React Native","Expo","Jetpack Compose","Java"],"Robotics":["ROS 2","Nav2","SLAM Toolbox","URDF / TF","Raspberry Pi","ESP32","ESP8266","Arduino","LiDAR","IMU","Linux"],"Data & AI":["Python","OpenCV","Pandas","NumPy","TensorFlow","PyTorch","Scikit-learn","R"],"Databases":["MySQL","PostgreSQL","MongoDB","SQLite","Firebase","Prisma"],"Tools":["Git","GitHub Actions","Docker","AWS","Postman","Figma","Adobe XD","Vite","Android Studio"],"Explored":["C","C++","C#","Go","Rust","Swift","Dart","Angular","Vue","Svelte","Flutter","Unity","MATLAB"]};
+const $=id=>document.getElementById(id);const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let soundEnabled=false,audioCtx;function sound(kind='tick'){if(!soundEnabled)return;try{audioCtx ||= new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume();let at=audioCtx.currentTime;let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=kind==='turn'?'triangle':'sine';o.frequency.setValueAtTime(kind==='turn'?150:kind==='award'?570:kind==='reveal'?380:810,at);o.frequency.exponentialRampToValueAtTime(kind==='turn'?65:kind==='award'?850:kind==='reveal'?190:450,at+.12);g.gain.setValueAtTime(.001,at);g.gain.exponentialRampToValueAtTime(.035,at+.015);g.gain.exponentialRampToValueAtTime(.001,at+.17);o.connect(g).connect(audioCtx.destination);o.start(at);o.stop(at+.19)}catch{}}
+$('sound').addEventListener('click',()=>{soundEnabled=!soundEnabled;$('sound').setAttribute('aria-pressed',String(soundEnabled));$('sound').textContent=soundEnabled?'Sound on ♪':'Sound off ♪';if(soundEnabled)sound('award')});
+let current=0,stage='idea';const dots=$('dots');projects.forEach((p,i)=>{let b=document.createElement('button');b.setAttribute('aria-label',p.title);b.onclick=()=>selectProject(i,i>=current?1:-1);dots.append(b)});
+function showStage(s,play=true){stage=s;document.querySelectorAll('.stage-button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.stage===s)));$('stageText').textContent=projects[current][s];if(play)sound('tick')}
+function updateProject(){const p=projects[current];$('projectTitle').textContent=p.title;$('projectType').textContent=p.type+' / '+p.tag;$('projectDesc').textContent=p.desc;$('projectNumber').textContent=String(current+1).padStart(2,'0')+' / '+String(projects.length).padStart(2,'0')+' exhibits';$('fallbackProjectName').textContent=p.title;$('projectLink').hidden=!p.link;$('privateNote').hidden=!!p.link;if(p.link)$('projectLink').href=p.link;[...dots.children].forEach((b,i)=>b.setAttribute('aria-current',String(i===current)));showStage('idea',false)}
+function selectProject(i,direction=1){i=(i+projects.length)%projects.length;if(i===current)return;current=i;updateProject();sound('turn');$('projectScene').style.setProperty('--fallback-rotation',direction*360*(current+1)+'deg');window.dispatchEvent(new CustomEvent('exhibit-change',{detail:{index:current,direction}}))}
+$('next').onclick=()=>selectProject(current+1);$('prev').onclick=()=>selectProject(current-1,-1);$('exploreNext').onclick=()=>selectProject(current+1);document.querySelectorAll('.stage-button').forEach(x=>x.onclick=()=>showStage(x.dataset.stage));updateProject();
+let startX=0,startY=0;const projectScene=$('projectScene');projectScene.addEventListener('pointerdown',e=>{startX=e.clientX;startY=e.clientY;try{projectScene.setPointerCapture(e.pointerId)}catch{}});projectScene.addEventListener('pointerup',e=>{let dx=e.clientX-startX,dy=e.clientY-startY;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))selectProject(current+(dx<0?1:-1),dx<0?1:-1)});projectScene.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();let d=e.key==='ArrowLeft'?-1:1;selectProject(current+d,d)}});
+let selectedAchievement=0;function revealAchievement(i,play=true){if(i===selectedAchievement&&play)return;selectedAchievement=i;document.querySelectorAll('.artifact').forEach((b,j)=>{let active=Number(b.dataset.ach)===i;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active))});let [title,desc]=achievements[i];$('achievementDetail').replaceChildren(Object.assign(document.createElement('strong'),{textContent:title}),Object.assign(document.createElement('p'),{textContent:desc}));if(play)sound('award')}
+document.querySelectorAll('.artifact').forEach(b=>{let i=Number(b.dataset.ach);b.addEventListener('click',()=>revealAchievement(i));b.addEventListener('focus',()=>revealAchievement(i));b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')revealAchievement(i)})});
+function showSkills(group,play=true){$('skillsGrid').replaceChildren(...groups[group].map(name=>{let el=document.createElement('div');el.className='skill';let icon=document.createElement('b');icon.textContent=name.slice(0,3).toUpperCase();let label=document.createElement('span');label.textContent=name;el.append(icon,label);return el}));[...$('skillTabs').children].forEach(b=>b.setAttribute('aria-pressed',String(b.textContent===group)));if(play)sound('tick')}
+Object.keys(groups).forEach(g=>{let b=document.createElement('button');b.textContent=g;b.onclick=()=>showSkills(g);$('skillTabs').append(b)});showSkills('Robotics',false);
+if(!reduced&&'IntersectionObserver'in window){document.body.classList.add('js-motion');let observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');sound('reveal');observer.unobserve(e.target)}}),{threshold:.13});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el))}
+const sections=[...document.querySelectorAll('main .chapter')];let chapterObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.nav a,.rail a').forEach(a=>a.classList.toggle('active',a.hash==='#'+e.target.id))}}),{threshold:.36});sections.forEach(s=>chapterObserver.observe(s));
+window.addEventListener('studio-object',e=>{sound('tick');$('studioScene').querySelector('.scene-caption').textContent=e.detail.label;setTimeout(()=>{$('studioScene').querySelector('.scene-caption').textContent='STUDIO / INTERACTIVE MODEL'},3000)});
+</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const M=(color,metalness=.1,roughness=.52)=>new THREE.MeshStandardMaterial({color,metalness,roughness});
+const wood=M(0x85512c,.06,.8),darkwood=M(0x4d2b1a,.08,.8),metal=M(0x69656b,.65,.37),black=M(0x202223,.25,.42),ivory=M(0xe0c39a,.03,.7),cyan=new THREE.MeshStandardMaterial({color:0x44dfea,emissive:0x14aeb9,emissiveIntensity:.6,roughness:.3}),orange=M(0xf0ad4c,.2,.45);
+function box(w,h,d,mat,x=0,y=0,z=0){let o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return o}
+function cyl(rt,rb,h,mat,x=0,y=0,z=0,n=48){let o=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,n),mat);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;return o}
+function sphere(r,mat,x=0,y=0,z=0){let o=new THREE.Mesh(new THREE.SphereGeometry(r,16,12),mat);o.position.set(x,y,z);o.castShadow=true;return o}
+function screenTexture(title,color){const c=document.createElement('canvas');c.width=768;c.height=432;const g=c.getContext('2d');let a=g.createLinearGradient(0,0,768,432);a.addColorStop(0,'#10202b');a.addColorStop(1,'#092f3b');g.fillStyle=a;g.fillRect(0,0,768,432);g.strokeStyle=color;g.lineWidth=3;g.strokeRect(22,22,724,388);g.fillStyle=color;g.font='bold 38px system-ui';let words=title.split(' '),lines=[''];for(let w of words){let last=lines.length-1;if((lines[last]+w).length>23)lines.push(w+' ');else lines[last]+=w+' '}lines.slice(0,3).forEach((l,i)=>g.fillText(l.trim(),55,110+48*i));g.font='20px monospace';g.fillStyle='#d3e9eb';g.fillText('RAM / PROJECT STUDIO',55,318);g.fillStyle=color;for(let i=0;i<12;i++){g.fillRect(55+i*52,358,32,4+(i%3)*3)}const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t}
+function monitor(title,color,scale=1){let g=new THREE.Group();g.add(box(2.8,1.7,.17,black,0,1.52,0));g.add(box(2.65,1.55,.04,new THREE.MeshBasicMaterial({map:screenTexture(title,color)}),0,1.52,.106));g.add(box(.25,.68,.2,metal,0,.5,0));g.add(box(1.05,.09,.53,metal,0,.09,.12));g.scale.setScalar(scale);g.userData.label=title;return g}
+function phone(title,color,scale=1){let g=new THREE.Group();g.add(box(.83,1.58,.15,black,0,.8,0));g.add(box(.71,1.41,.035,new THREE.MeshBasicMaterial({map:screenTexture(title,color)}),0,.83,.094));g.add(box(.14,.025,.02,metal,0,1.5,.113));g.scale.setScalar(scale);g.userData.label=title;return g}
+function robot(scale=1){let g=new THREE.Group();g.add(box(1.35,.35,.85,black,0,.35,0),box(1.1,.12,.7,orange,0,.6,0),box(.8,.23,.63,metal,0,.76,0));for(let x of [-.58,.58])for(let z of [-.42,.42]){let w=cyl(.27,.27,.15,black,x,.25,z,24);w.rotation.z=Math.PI/2;g.add(w);let hub=cyl(.13,.13,.17,orange,x,.25,z,24);hub.rotation.z=Math.PI/2;g.add(hub)}g.add(box(.47,.28,.2,black,0,1,.1));g.add(sphere(.105,cyan,-.13,1,.23),sphere(.105,cyan,.13,1,.23));g.add(cyl(.025,.025,.32,metal,.38,.98,0),sphere(.07,orange,.38,1.16,0));g.scale.setScalar(scale);g.userData.label='Robotics / IoT';return g}
+function plant(scale=1){let g=new THREE.Group();g.add(cyl(.22,.15,.35,M(0xb57c53),0,.175,0));let leaf=M(0x4a8646);for(let i=0;i<8;i++){let a=i*Math.PI/4;let l=sphere(.17,leaf,Math.cos(a)*.17,.52+(i%3)*.09,Math.sin(a)*.17);l.scale.set(.53,1.65,.6);l.rotation.z=Math.sin(a)*.65;g.add(l)}g.scale.setScalar(scale);return g}
+function lamp(){let g=new THREE.Group();g.add(cyl(.28,.28,.07,metal,0,.04,0));let arm=cyl(.038,.038,1,metal,.15,.53,0);arm.rotation.z=-.30;g.add(arm);let arm2=cyl(.035,.035,.64,metal,.44,1.02,0);arm2.rotation.z=-1.08;g.add(arm2);let shade=cyl(.12,.25,.25,orange,.73,1.12,0);shade.rotation.z=.38;g.add(shade);g.add(sphere(.10,new THREE.MeshBasicMaterial({color:0xffd38e}),.73,1.01,0));let l=new THREE.PointLight(0xffa74b,5,4);l.position.set(.74,.96,.06);g.add(l);return g}
+function layoutScene(el,kind){let scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(35,1,.1,80),renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.8));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.35;el.insertBefore(renderer.domElement,el.firstChild);camera.position.set(5.2,3.5,7.6);camera.lookAt(0,.65,0);scene.add(new THREE.HemisphereLight(0xffe3c0,0x3b2920,2));let key=new THREE.DirectionalLight(0xffd09b,3.6);key.position.set(3,7,5);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.camera.left=-5;key.shadow.camera.right=5;key.shadow.camera.top=5;key.shadow.camera.bottom=-5;scene.add(key);let rim=new THREE.DirectionalLight(0x57e8f2,1.75);rim.position.set(-4,2,-4);scene.add(rim);let fill=new THREE.PointLight(0xf5b968,10,10);fill.position.set(-4,3,5);scene.add(fill);const group=new THREE.Group();scene.add(group);let visible=true;new IntersectionObserver(es=>{visible=es[0].isIntersecting},{rootMargin:'80px'}).observe(el);const resize=()=>{let r=el.getBoundingClientRect();if(!r.width||!r.height)return;renderer.setSize(r.width,r.height,false);camera.aspect=r.width/r.height;camera.updateProjectionMatrix();renderer.render(scene,camera)};new ResizeObserver(resize).observe(el);resize();el.classList.add('ready');return {el,scene,camera,renderer,group,visible:()=>visible,kind}}
+const studies=projects;let studio,display;try{studio=layoutScene(document.getElementById('studioScene'),'studio');const g=studio.group;g.add(box(4.7,.28,2.55,wood,0,-.2,0));g.add(box(4.6,.12,2.4,darkwood,0,-.42,0));let mon=monitor('from code to circuits','#51e2e9',1.06);mon.position.set(.1,.01,-.45);g.add(mon);let keyboard=box(1.8,.12,.55,black,.0,.04,.87);g.add(keyboard);for(let i=0;i<11;i++)for(let j=0;j<3;j++)g.add(box(.11,.035,.11,M(0x9cabb0,.12,.65),-.78+i*.15,.115,.68+j*.15));let mouse=box(.24,.15,.4,metal,1.17,.03,.91);g.add(mouse);let l=lamp();l.position.set(-1.95,.06,-.6);g.add(l);let p=plant(1.1);p.position.set(-1.82,.02,.65);g.add(p);let r=robot(.65);r.position.set(1.69,.04,.55);r.rotation.y=-.25;g.add(r);let phoneObj=phone('Mobile apps','#f3b45c',.6);phoneObj.position.set(1.55,.04,-.63);phoneObj.rotation.y=-.25;g.add(phoneObj);for(let i=0;i<3;i++){let board=box(.62,.055,.4,cyan,-.7+i*.69,-.72+i*.04,.33);board.rotation.y=.05*i;g.add(board)};const floaters=[];for(let i=0;i<3;i++){let o=box(.48,.48,.055,cyan,-2+i*2,2.3+(i%2)*.35,-.24);o.rotation.y=.2*i;g.add(o);floaters.push({o,y:o.position.y,phase:i})};let yaw=-.15,drag=false,last=0,dist=0,ray=new THREE.Raycaster();const can=studio.renderer.domElement;can.addEventListener('pointerdown',e=>{drag=true;dist=0;last=e.clientX;can.setPointerCapture(e.pointerId)});can.addEventListener('pointermove',e=>{if(drag){let dx=e.clientX-last;dist+=Math.abs(dx);yaw+=dx*.008;last=e.clientX}});can.addEventListener('pointerup',e=>{drag=false;if(dist<10){let rect=can.getBoundingClientRect();ray.setFromCamera(new THREE.Vector2((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1),studio.camera);let hit=ray.intersectObjects(g.children,true)[0];if(hit){let o=hit.object;while(o&&!o.userData.label&&o!==g)o=o.parent;window.dispatchEvent(new CustomEvent('studio-object',{detail:{label:o?.userData.label||'Handcrafted studio / explore my work'}}))}}});can.addEventListener('pointercancel',()=>drag=false);studio.el.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();yaw+=(e.key==='ArrowLeft'?-1:1)*.25}});studio.tick=t=>{g.rotation.y+=(yaw-g.rotation.y)*.09;if(!reduce){g.position.y=Math.sin(t*.0012)*.06;floaters.forEach(f=>f.o.position.y=f.y+Math.sin(t*.002+f.phase)*.1)}};
+}catch(e){console.warn('3D studio unavailable; fallback shown',e)}
+try{display=layoutScene(document.getElementById('projectScene'),'gallery');display.camera.position.set(5.3,3.25,7.8);display.camera.lookAt(0,.58,0);const g=display.group;g.add(cyl(2.65,2.72,.48,darkwood,0,-.25,0,80));g.add(cyl(2.68,2.68,.10,wood,0,.04,0,80));let ring=new THREE.Mesh(new THREE.TorusGeometry(2.48,.025,8,80),cyan);ring.rotation.x=Math.PI/2;ring.position.y=.1;g.add(ring);const exhibit=new THREE.Group();g.add(exhibit);function disposeObject(root){root.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material?.map)o.material.map.dispose()})}
+function buildExhibit(i){while(exhibit.children.length){const child=exhibit.children[0];exhibit.remove(child);disposeObject(child)}let p=studies[i];let prop=plant(.85);prop.position.set(-2,.1,-.35);exhibit.add(prop);if(p.kind==='robot'){let main=robot(1.62);main.position.set(.1,.12,.02);exhibit.add(main);let m=monitor('Robot control',p.color,.51);m.position.set(-1.3,.12,-.57);exhibit.add(m);let ph=phone('Mission',p.color,.65);ph.position.set(1.7,.12,.05);exhibit.add(ph)}else if(p.kind==='phone'){let ph=phone(p.title,p.color,1.45);ph.position.set(.1,.12,.1);exhibit.add(ph);let m=monitor('Project dashboard',p.color,.55);m.position.set(1.35,.12,-.6);m.rotation.y=-.25;exhibit.add(m);let r=phone('App preview',p.color,.65);r.position.set(-1.12,.12,.4);exhibit.add(r)}else{let m=monitor(p.title,p.color,.91);m.position.set(.1,.12,-.38);exhibit.add(m);let ph=phone(p.title,p.color,.75);ph.position.set(-1.42,.12,.36);ph.rotation.y=.27;exhibit.add(ph);let r=robot(.65);r.position.set(1.65,.12,.45);r.rotation.y=-.28;exhibit.add(r)}}buildExhibit(0);let angle=0,transition=null,shown=0;window.addEventListener('exhibit-change',e=>{const i=e.detail.index,dir=e.detail.direction;if(reduce){buildExhibit(i);shown=i;return}transition={start:performance.now(),from:angle,to:angle+dir*Math.PI*2,index:i,swapped:false}});display.tick=t=>{if(transition){let q=Math.min(1,(t-transition.start)/780),ease=q*q*(3-2*q);angle=transition.from+(transition.to-transition.from)*ease;g.rotation.y=angle;if(q>=.48&&!transition.swapped){buildExhibit(transition.index);shown=transition.index;transition.swapped=true}if(q>=1)transition=null}else{g.rotation.y=angle; if(!reduce)exhibit.position.y=.025*Math.sin(t*.002)}};display.camera.lookAt(0,.65,0)
+}catch(e){console.warn('3D gallery unavailable; fallback shown',e)}
+function frame(t){for(let v of [studio,display])if(v&&v.visible()){v.tick?.(t);v.renderer.render(v.scene,v.camera)}requestAnimationFrame(frame)}requestAnimationFrame(frame);
+</script></body></html>
